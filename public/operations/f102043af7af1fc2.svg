@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon-button__icon" clip-path="url(#clip0_0_218)">
+<path id="icon-button-icon__path" d="M8.94417 4.23C12.9334 3.75459 16.751 5.99468 18.2817 9.70917C18.3511 9.89626 18.3511 10.1021 18.2817 10.2892C17.9754 11.0317 17.5707 11.7296 17.0783 12.3642" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="#262626"/>
+<path id="icon-button-icon__path--2" d="M11.7367 11.7983C10.7557 12.7458 9.19645 12.7322 8.23212 11.7679C7.26779 10.8035 7.25424 9.24428 8.20167 8.26333" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="#262626"/>
+<path id="icon-button-icon__path--3" d="M14.5658 14.5825C12.3291 15.9075 9.62709 16.1954 7.16136 15.3716C4.69563 14.5477 2.70939 12.6934 1.71833 10.29C1.64888 10.1029 1.64888 9.8971 1.71833 9.71C2.45719 7.91821 3.75723 6.41437 5.42333 5.42417" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="#262626"/>
+<path id="icon-button-icon__path--4" d="M1.66667 1.66667L18.3333 18.3333" stroke-width="1.58333" stroke-linecap="round" stroke-linejoin="round" stroke="#262626"/>
+</g>
+<defs>
+<clipPath id="clip0_0_218">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

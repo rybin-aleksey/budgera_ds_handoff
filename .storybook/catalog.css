@@ -1,0 +1,98 @@
+.budgera {
+  padding: var(--spacing-4);
+  max-width: 1080px;
+  margin: auto;
+}
+.matrix {
+  display: grid;
+  gap: var(--spacing-6);
+}
+.matrix > div {
+  display: grid;
+  gap: var(--spacing-2);
+  justify-items: start;
+  border-bottom: var(--line);
+  padding-bottom: var(--spacing-4);
+}
+.matrix > div > section,
+.matrix > div > .bg-transaction,
+.matrix > div > .bg-grid,
+.matrix > div > .bg-row,
+.matrix > div > .bg-segments,
+.matrix > div > .bg-stack {
+  width: 100%;
+}
+.budgera:has(.bg-dialog) {
+  background: var(--bg-baseGray);
+  padding: var(--spacing-8);
+  border-radius: var(--radius);
+}
+.library h1 {
+  font: var(--type-heading-h1);
+  font-size: var(--spacing-8);
+  margin: var(--spacing-3) 0 var(--spacing-8);
+}
+.library h2 {
+  font: var(--type-heading-h2-medium);
+  margin: var(--spacing-6) 0 var(--spacing-3);
+}
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--spacing-4);
+}
+.swatches article {
+  border: var(--line);
+  padding: var(--spacing-3);
+  display: grid;
+  align-content: start;
+  gap: var(--spacing-2);
+  border-radius: var(--radius);
+}
+.swatch,
+.measure {
+  height: var(--spacing-15);
+  background: var(--bg-subtle);
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+.swatch > div {
+  height: 100%;
+}
+.measure {
+  display: flex;
+  align-items: center;
+}
+.measure i {
+  height: var(--spacing-4);
+  background: var(--accent);
+}
+.typeRow {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--spacing-6);
+  padding: var(--spacing-4) 0;
+  border-bottom: var(--line);
+  align-items: center;
+}
+.demo-surface {
+  max-width: 720px;
+  margin: auto;
+  background: var(--paper);
+  padding: var(--spacing-6);
+  border-radius: var(--radius);
+  box-shadow: 0 var(--spacing-1) var(--spacing-6) var(--shadow-default);
+}
+.demo-surface h2 {
+  font: var(--type-heading-h2);
+  margin: 0;
+}
+.demo-surface .bg-row {
+  flex-wrap: wrap;
+}
+.demo-surface output {
+  color: var(--typography-success);
+}
+.bg-stack > .bg-btn {
+  align-self: stretch;
+}

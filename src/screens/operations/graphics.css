@@ -1,0 +1,326 @@
+﻿.operations {
+  --card-symbol: url("/operations/5c89b7a3e36767ae.svg");
+}
+.operations
+  :is(
+    .round,
+    .brand,
+    .bg-nav .bg-icon,
+    .bg-operation button,
+    .bg-dialog-head button
+  )
+  svg {
+  display: none;
+}
+.operations .bg-nav:before,
+.operations .bg-nav:after,
+.operations .bg-nav .grow:before,
+.operations .bg-nav .grow:after {
+  display: block;
+  content: "";
+  width: var(--spacing-10);
+  height: var(--spacing-10);
+  flex: none;
+}
+.operations .bg-nav:before {
+  order: 1;
+}
+.operations .bg-nav .brand {
+  order: 0;
+}
+.operations .bg-nav button:nth-child(2) {
+  order: 2;
+}
+.operations .bg-nav button:nth-child(3) {
+  order: 3;
+}
+.operations .bg-nav:after {
+  order: 4;
+}
+.operations .bg-nav .accent {
+  order: 5;
+}
+.operations .bg-nav .grow {
+  order: 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+.operations .bg-nav button:last-child {
+  order: 7;
+}
+.operations .bg-operation .bg-btn:before,
+.operations .op-form .bg-segments button:before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+.operations .op-form .bg-segments button:before {
+  margin-right: var(--spacing-1-5);
+}
+.operations .picked .round {
+  background-color: var(--accent);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .picked .round svg {
+  display: none;
+}
+.operations .cat21 .round:after {
+  content: "Ин";
+}
+.operations .brand {
+  background-image: url("/operations/cd4a637168fe3237.svg");
+  background-size: var(--spacing-8) auto;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav:before {
+  background-image: url("/operations/8e0e11415c0cccc9.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav button:nth-child(2) {
+  background-image: url("/operations/ad259528c62aede0.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav button:nth-child(3) {
+  background-image: url("/operations/34ce1ab2bfab3260.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav:after {
+  background-image: url("/operations/bc0bbd99a950a5fd.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav .accent {
+  background-image: url("/operations/9c7219658042274d.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav .grow:before {
+  background-image: url("/operations/93500b0d80bbe01f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav .grow:after {
+  background-image: url("/operations/f102043af7af1fc2.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-nav button:last-child {
+  background-image: url("/operations/33e9962a9178f567.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-operation button:first-child {
+  background-image: url("/operations/364a493ce3a9ca5e.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-operation button:last-child {
+  background-image: url("/operations/20797b48c7a8a7ff.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-operation .copy:before {
+  background-image: url("/operations/4d46c6443d25c6c8.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-operation .refund:before {
+  background-image: url("/operations/bf971f64cd445915.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .bg-dialog-head button {
+  background-image: url("/operations/b5de2a2c428f6d12.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .unknown .round {
+  background-image: url("/operations/3ad5356dbb7d7d4f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .picked .round {
+  background-color: var(--accent);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .phone .round {
+  background-image: url("/operations/ab8443e8d477c46c.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .income .round {
+  background-image: url("/operations/1cdf0f861f09b69f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cafe .round {
+  background-image: url("/operations/92f0ef2d2167d87c.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .groceries .round {
+  background-image: url("/operations/3198893a63c0c8a6.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .travel .round {
+  background-image: url("/operations/ff06c0c48ad53aad.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .health .round {
+  background-image: url("/operations/2965762263a697df.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat0 .round {
+  background-image: url("/operations/1cdf0f861f09b69f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat1 .round {
+  background-image: url("/operations/fbc08b3854d2dee8.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat2 .round {
+  background-image: url("/operations/6f85e6d6def707a9.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat3 .round {
+  background-image: url("/operations/ffd5bf0eb271d2b8.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat4 .round {
+  background-image: url("/operations/a03fe3b8a3d5bd45.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat5 .round {
+  background-image: url("/operations/020b1b6f6960983f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat6 .round {
+  background-image: url("/operations/dfd60154e15c8d25.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat7 .round {
+  background-image: url("/operations/42e1e40ae90ea633.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat8 .round {
+  background-image: url("/operations/a87a54ca49d4d8bb.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat9 .round {
+  background-image: url("/operations/09af4b8e4eb22ea0.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat10 .round {
+  background-image: url("/operations/ef4d86a0541d63d8.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat11 .round {
+  background-image: url("/operations/b61991607e64365f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat12 .round {
+  background-image: url("/operations/c5964bd42da2bfa0.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat13 .round {
+  background-image: url("/operations/0799236bc0ea2565.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat14 .round {
+  background-image: url("/operations/040962e23f47f8cc.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat15 .round {
+  background-image: url("/operations/fb97f5160516f73b.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat16 .round {
+  background-image: url("/operations/f36472ab4b0f9900.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat17 .round {
+  background-image: url("/operations/11304792fb0d939d.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat18 .round {
+  background-image: url("/operations/66878dbb8ae820c8.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat19 .round {
+  background-image: url("/operations/1bd0e8c67d96134f.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .cat20 .round {
+  background-image: url("/operations/4f60c8f3b46b7f91.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .op-form .bg-segments button:nth-child(1):before {
+  background-image: url("/operations/eabd2e99a33844e7.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .op-form .bg-segments button:nth-child(2):before {
+  background-image: url("/operations/d59f752de684df27.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .op-form .bg-segments button:nth-child(3):before {
+  background-image: url("/operations/fde424f11edda606.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.operations .op-form .bg-segments button:nth-child(4):before {
+  background-image: url("/operations/b6ab14800a3fa918.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Figma crops each glyph to its own bounds. Keep the intrinsic SVG size inside the common circular slot. */
+.operations .multiple .cafe .round {
+  background-image: url("/operations/0b489a65139c1b7f.svg");
+}
+.operations .multiple .phone .round {
+  background-image: url("/operations/faf6815a2b628697.svg");
+}
+.operations .multiple .travel .round {
+  background-image: url("/operations/872b14715bf5a700.svg");
+}
+.operations .picked .bg-transaction .round {
+  background-image: url("/operations/096b1600f1f6c0f7.svg");
+}
+.operations.categorized .cat17 .round {
+  background-image: url("/operations/c69f2df091d221d5.svg");
+}

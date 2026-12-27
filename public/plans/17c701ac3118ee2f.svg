@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="51" height="32" viewBox="0 0 51 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Switcher">
+<rect id="switcher__track" width="51" height="32" rx="16" fill="#D4D4D4"/>
+<path id="switcher__thumb" d="M16 28C22.6274 28 28 22.6274 28 16C28 9.37258 22.6274 4 16 4C9.37258 4 4 9.37258 4 16C4 22.6274 9.37258 28 16 28Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</svg>
